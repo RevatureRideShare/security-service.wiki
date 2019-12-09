@@ -94,7 +94,7 @@
 * String TOKEN_PREFIX - Plain text prefix prepended to the JWT.
 * String HEADER_STRING - Key in the key value pair attached to the header of requests.
 ## SecurityConfiguration
-* void configure(AuthenticationManagerBuilder auth) - Probably involved in the environmental variable issue mentioned above.
+* void configure(AuthenticationManagerBuilder auth) - **Probably involved in the environmental variable issue mentioned above.**
 * void configure(HttpSecurity http) - Defines what roles can access what endpoints.
 * DaoAuthenticationProvider authenticationProvider() - Provides the PasswordEncoder and UserDetailsService during startup.
 
