@@ -78,7 +78,7 @@
 * GET ("/housing-location/{training-location}/housing-location") - String getHousingLocationsByTrainingLocation() 
 * POST ("/training-location") - String createTrainingLocation() 
 * GET ("/training-location") - String getAllTrainingLocations() 
-## JwtAuthenticationFilter **(THERE ARE SYSTEM ENVIRONMENT VARIABLES IN THIS CLASS THAT WILL NEED TO BE FIXED TO ACTUALLY WORK, RIGHT NOW THEY ARE HARD CODED BECAUSE SPRING SECURITY HANDLES AuthenticationManager IN THE BACKGROUND)**
+## JwtAuthenticationFilter
 * To fix the system environment variables @Component should be added to the class and then the issues should be debugged from there.
 * This class handles login and registration.
 * Authentication attemptAuthentication(HttpServletRequest request, HttpServletResponse response) - Handles authentication attempts.
@@ -94,7 +94,7 @@
 * String TOKEN_PREFIX - Plain text prefix prepended to the JWT.
 * String HEADER_STRING - Key in the key value pair attached to the header of requests.
 ## SecurityConfiguration
-* void configure(AuthenticationManagerBuilder auth) - **Probably involved in the environmental variable issue mentioned above.**
+* void configure(AuthenticationManagerBuilder auth)
 * void configure(HttpSecurity http) - Defines what roles can access what endpoints.
 * DaoAuthenticationProvider authenticationProvider() - Provides the PasswordEncoder and UserDetailsService during startup.
 
